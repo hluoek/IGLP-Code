@@ -1,0 +1,11 @@
+*.pyc
+/dataset
+/rec
+env.yaml
+*.txt
+/experiment
+/image
+/run
+*.sh
+/logs
+*.json
